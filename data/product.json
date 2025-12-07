@@ -1,0 +1,55 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 15 128GB",
+    "offers": [
+      {
+        "seller": "Amazon",
+        "price": 69999,
+        "url": "https://example.com/amazon/iphone-15"
+      },
+      {
+        "seller": "Flipkart",
+        "price": 68499,
+        "url": "https://example.com/flipkart/iphone-15"
+      },
+      {
+        "seller": "Croma",
+        "price": 70490,
+        "url": "https://example.com/croma/iphone-15"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy S23",
+    "offers": [
+      {
+        "seller": "Amazon",
+        "price": 54999,
+        "url": "https://example.com/amazon/s23"
+      },
+      {
+        "seller": "Flipkart",
+        "price": 56499,
+        "url": "https://example.com/flipkart/s23"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Boat Airdopes 141",
+    "offers": [
+      {
+        "seller": "Amazon",
+        "price": 1199,
+        "url": "https://example.com/amazon/airdopes-141"
+      },
+      {
+        "seller": "Flipkart",
+        "price": 1099,
+        "url": "https://example.com/flipkart/airdopes-141"
+      }
+    ]
+  }
+]
